@@ -1,0 +1,11 @@
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\bin\Debug\net9.0\Domain.deps.json
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\bin\Debug\net9.0\Domain.dll
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\bin\Debug\net9.0\Domain.pdb
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\obj\Debug\net9.0\Domain.dll
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\obj\Debug\net9.0\refint\Domain.dll
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\obj\Debug\net9.0\Domain.pdb
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Domain\obj\Debug\net9.0\ref\Domain.dll

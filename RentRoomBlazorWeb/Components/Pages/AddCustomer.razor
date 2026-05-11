@@ -1,0 +1,110 @@
+﻿@page "/add_customer"
+@rendermode InteractiveServer
+@using Domain.Models
+@using Framework.Services
+@inject ICustomerService CustomerService
+@inject NavigationManager Navigation
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize]
+
+<h3>Add Customer</h3>
+
+@if (!string.IsNullOrEmpty(errorMessage))
+{
+    <div class="alert alert-danger">
+        @errorMessage
+    </div>
+}
+
+<div class="mb-2">
+    <label>Customer Name</label><br />
+
+    <InputText class="form-control"
+               @bind-Value="customer.CustomerName" />
+</div>
+
+<div class="mb-2">
+    <label>Contact Number</label><br />
+
+    <InputText class="form-control"
+               @bind-Value="customer.ContactNumber" />
+</div>
+
+<div class="mb-2">
+    <label>Room Number</label><br />
+
+    <InputNumber class="form-control"
+                 @bind-Value="customer.RoomNumber" />
+</div>
+
+<div class="mb-3">
+    <label>Room Type</label><br />
+
+    <InputText class="form-control"
+               @bind-Value="customer.RoomType" />
+</div>
+
+<div>
+
+    <button class="btn btn-primary"
+            @onclick="SaveAsync"
+            disabled="@isSaving">
+
+        @((isSaving) ? "Saving..." : "Save")
+
+    </button>
+
+    <button type="button"
+            class="btn btn-secondary ms-2"
+            @onclick="Back"
+            disabled="@isSaving">
+
+        Back
+
+    </button>
+
+</div>
+
+@code {
+
+    Customer customer = new();
+
+    bool isSaving = false;
+
+    string? errorMessage;
+
+    async Task SaveAsync()
+    {
+        if (string.IsNullOrWhiteSpace(customer.CustomerName) ||
+            string.IsNullOrWhiteSpace(customer.ContactNumber))
+        {
+            errorMessage = "Name and Contact are required.";
+            return;
+        }
+
+        errorMessage = null;
+
+        isSaving = true;
+
+        try
+        {
+            await Task.Run(() =>
+                CustomerService.CreateCustomer(customer));
+
+            Navigation.NavigateTo("/customers", true);
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Save failed: {ex.Message}";
+        }
+        finally
+        {
+            isSaving = false;
+        }
+    }
+
+    void Back()
+    {
+        Navigation.NavigateTo("/customers", true);
+    }
+}

@@ -1,0 +1,6 @@
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Data\bin\Debug\Data.dacpac
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Data\bin\Debug\Data.dll
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Data\bin\Debug\Data.pdb
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Data\obj\Debug\Data.sqlproj.AssemblyReference.cache
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Data\obj\Debug\Data.dll
+D:\Mga sawi sa pag ibig\BernallSolutionIPT102\Data\obj\Debug\Data.pdb

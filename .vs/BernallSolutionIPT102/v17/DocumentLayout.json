@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\rentroommanagement\\viewmodels\\addcustomerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|solutionrelative:rentroommanagement\\viewmodels\\addcustomerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\rentroommanagement\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|solutionrelative:rentroommanagement\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\rentroommanagement\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|solutionrelative:rentroommanagement\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\rentroommanagement\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|solutionrelative:rentroommanagement\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\rentroommanagement\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|solutionrelative:rentroommanagement\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\framework\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|solutionrelative:framework\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\framework\\services\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|solutionrelative:framework\\services\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\framework\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|solutionrelative:framework\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\framework\\repositories\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|solutionrelative:framework\\repositories\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\framework\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|solutionrelative:framework\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCB27D4-00D4-4D63-A15E-439FAA44EAD4}|Domain\\Domain.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\domain\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCB27D4-00D4-4D63-A15E-439FAA44EAD4}|Domain\\Domain.csproj|solutionrelative:domain\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\framework\\framework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E36FD9D6-50B1-48E7-8121-D4A7BE573BE0}|Framework\\Framework.csproj|solutionrelative:framework\\framework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\rentroommanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|solutionrelative:rentroommanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\rentroommanagement\\views\\homerentroomview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|solutionrelative:rentroommanagement\\views\\homerentroomview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\rentroommanagement\\views\\addrentroomview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|solutionrelative:rentroommanagement\\views\\addrentroomview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|d:\\mga sawi sa pag ibig\\bernallsolutionipt102\\rentroommanagement\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B1227371-AD86-4F46-8F96-B6E740595FE8}|RentRoomManagement\\RentRoomManagement.csproj|solutionrelative:rentroommanagement\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Framework\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Framework\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:24:13.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Services\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "Framework\\Services\\ICustomerService.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Services\\ICustomerService.cs",
+              "RelativeToolTip": "Framework\\Services\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:23:49.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "Framework\\Services\\CustomerService.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Services\\CustomerService.cs",
+              "RelativeToolTip": "Framework\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:23:38.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Repositories\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "Framework\\Repositories\\ICustomerRepository.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Repositories\\ICustomerRepository.cs",
+              "RelativeToolTip": "Framework\\Repositories\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:23:19.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "Framework\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "Framework\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:23:07.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Framework",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Framework.csproj",
+              "RelativeDocumentMoniker": "Framework\\Framework.csproj",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Framework\\Framework.csproj",
+              "RelativeToolTip": "Framework\\Framework.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-11T03:22:36.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Domain\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Customer.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\Domain\\Models\\Customer.cs",
+              "RelativeToolTip": "Domain\\Models\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:22:15.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "RentRoomManagement\\appsettings.json",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\appsettings.json",
+              "RelativeToolTip": "RentRoomManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T03:21:19.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeRentRoomView.xaml",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\Views\\HomeRentRoomView.xaml",
+              "RelativeDocumentMoniker": "RentRoomManagement\\Views\\HomeRentRoomView.xaml",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\Views\\HomeRentRoomView.xaml",
+              "RelativeToolTip": "RentRoomManagement\\Views\\HomeRentRoomView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T03:18:33.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AddRentRoomView.xaml",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\Views\\AddRentRoomView.xaml",
+              "RelativeDocumentMoniker": "RentRoomManagement\\Views\\AddRentRoomView.xaml",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\Views\\AddRentRoomView.xaml",
+              "RelativeToolTip": "RentRoomManagement\\Views\\AddRentRoomView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T03:18:12.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "RentRoomManagement\\Views\\MainWindow.xaml",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "RentRoomManagement\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T03:17:30.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "RentRoomManagement\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "RentRoomManagement\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:16:45.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "RentRoomManagement\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "RentRoomManagement\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:16:36.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "RentRoomManagement\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "RentRoomManagement\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:16:15.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddCustomerViewModel.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\ViewModels\\AddCustomerViewModel.cs",
+              "RelativeDocumentMoniker": "RentRoomManagement\\ViewModels\\AddCustomerViewModel.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\ViewModels\\AddCustomerViewModel.cs",
+              "RelativeToolTip": "RentRoomManagement\\ViewModels\\AddCustomerViewModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:16:04.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "RentRoomManagement\\Commands\\RelayCommand.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernallSolutionIPT102\\RentRoomManagement\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "RentRoomManagement\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:15:41.862Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

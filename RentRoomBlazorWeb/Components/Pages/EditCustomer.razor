@@ -1,0 +1,142 @@
+﻿@page "/edit_customer/{Id:int}"
+@rendermode InteractiveServer
+@using Domain.Models
+@using Framework.Services
+@using Microsoft.AspNetCore.Components.Forms
+@inject ICustomerService CustomerService
+@inject NavigationManager Navigation
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize]
+
+<h3>Edit Customer</h3>
+
+@if (loading)
+{
+    <p>Loading...</p>
+}
+else if (customer == null)
+{
+    <div class="alert alert-danger">
+        Customer not found.
+    </div>
+}
+else
+{
+    <EditForm Model="customer"
+              OnValidSubmit="SaveAsync">
+
+        <DataAnnotationsValidator />
+
+        <ValidationSummary />
+
+        <div class="mb-2">
+
+            <label>Customer Name</label><br />
+
+            <InputText class="form-control"
+                       @bind-Value="customer.CustomerName" />
+
+        </div>
+
+        <div class="mb-2">
+
+            <label>Contact Number</label><br />
+
+            <InputText class="form-control"
+                       @bind-Value="customer.ContactNumber" />
+
+        </div>
+
+        <div class="mb-2">
+
+            <label>Room Number</label><br />
+
+            <InputNumber class="form-control"
+                         @bind-Value="customer.RoomNumber" />
+
+        </div>
+
+        <div class="mb-3">
+
+            <label>Room Type</label><br />
+
+            <InputText class="form-control"
+                       @bind-Value="customer.RoomType" />
+
+        </div>
+
+        <div>
+
+            <button type="submit"
+                    class="btn btn-primary"
+                    disabled="@isSaving">
+
+                @((isSaving) ? "Saving..." : "Save")
+
+            </button>
+
+            <button type="button"
+                    class="btn btn-secondary ms-2"
+                    @onclick="Back"
+                    disabled="@isSaving">
+
+                Back
+
+            </button>
+
+        </div>
+
+    </EditForm>
+}
+
+@code {
+
+    [Parameter]
+    public int Id { get; set; }
+
+    Customer? customer;
+
+    bool loading = true;
+
+    bool isSaving = false;
+
+    string? errorMessage;
+
+    protected override void OnInitialized()
+    {
+        customer =
+            CustomerService.GetCustomers()
+            .FirstOrDefault(c => c.CustomerId == Id);
+
+        loading = false;
+    }
+
+    async Task SaveAsync()
+    {
+        if (customer == null)
+            return;
+
+        isSaving = true;
+
+        try
+        {
+            await Task.Run(() =>
+                CustomerService.EditCustomer(customer));
+
+            Navigation.NavigateTo("/customers", true);
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Save failed: {ex.Message}";
+        }
+        finally
+        {
+            isSaving = false;
+        }
+    }
+
+    void Back()
+    {
+        Navigation.NavigateTo("/customers", true);
+    }
+}
